@@ -1,0 +1,6 @@
+{
+  "name": "تدريب اختبار تحصيلي",
+  "description": "منصة تدريب تفاعلية للاختبار التحصيلي في الرياضيات والفيزياء والكيمياء والأحياء",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
